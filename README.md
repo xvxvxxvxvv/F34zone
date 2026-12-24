@@ -6,6 +6,16 @@
   <p><a href="https://f34zone.cv/">Official website</a> · <a href="https://f34zone.cv/download">Direct mirror</a> · <a href="https://github.com/xvxvxxvxvv/F34zone/releases/latest">Latest GitHub release</a> · <a href="https://github.com/xvxvxxvxvv/F34zone/issues">Report a problem</a></p>
 </div>
 
+## Screenshots
+
+F34zone 0.33.118 on Windows, shown with sample games and activity.
+
+![Library with six games saved for later](https://f34zone.cv/screenshots/0.33.118/library.png)
+
+| Downloads | Monthly recap |
+| :---: | :---: |
+| ![Download progress and queue controls](https://f34zone.cv/screenshots/0.33.118/downloads.png) | ![Monthly playtime and achievements](https://f34zone.cv/screenshots/0.33.118/review.png) |
+
 ## Getting started
 
 1. [Download F34zone](https://github.com/xvxvxxvxvv/F34zone/releases/latest/download/F34zone.exe) and save it in a folder where you have write access.
