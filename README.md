@@ -1,14 +1,14 @@
 <div align="center">
   <img src="https://f34zone.cv/mark.png" width="92" alt="F34zone logo">
   <h1>F34zone</h1>
-  <p>Game launcher for Windows x64</p>
-  <p><a href="https://github.com/xvxvxxvxvv/F34zone/releases/latest/download/F34zone.exe"><img src="https://img.shields.io/badge/Download_F34zone.exe-D71931?style=for-the-badge" alt="Download F34zone.exe"></a></p>
+  <p>Adult and hentai game launcher for Windows x64 · 18+</p>
+  <p><a href="https://github.com/xvxvxxvxvv/F34zone/releases/latest/download/F34zone.exe"><img src="https://img.shields.io/badge/Download_F34zone-D71931?style=for-the-badge" alt="Download F34zone"></a></p>
   <p><a href="https://f34zone.cv/">Official website</a> · <a href="https://f34zone.cv/download">Direct mirror</a> · <a href="https://github.com/xvxvxxvxvv/F34zone/releases/latest">Latest GitHub release</a> · <a href="https://github.com/xvxvxxvxvv/F34zone/issues">Report a problem</a></p>
 </div>
 
 ## Getting started
 
-1. [Download F34zone.exe](https://github.com/xvxvxxvxvv/F34zone/releases/latest/download/F34zone.exe) and save it in a folder where you have write access.
+1. [Download F34zone](https://github.com/xvxvxxvxvv/F34zone/releases/latest/download/F34zone.exe) and save it in a folder where you have write access.
 2. Run the launcher and sign in with your username and password. Email is optional when creating an account.
 3. Open **Discover** and choose a game. Start the download from its page or add it to your library for later.
 
