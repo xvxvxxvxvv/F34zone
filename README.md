@@ -1,0 +1,35 @@
+<div align="center">
+  <img src="https://f34zone.cv/mark.png" width="92" alt="F34zone logo">
+  <h1>F34zone</h1>
+  <p>Game launcher for Windows x64</p>
+  <p><a href="https://f34zone.cv/download"><img src="https://img.shields.io/badge/Download_F34zone.exe-D71931?style=for-the-badge" alt="Download F34zone.exe"></a></p>
+  <p><a href="https://f34zone.cv/">Official website</a> · <a href="https://github.com/xvxvxxvxvv/F34zone/releases/latest">Latest GitHub release</a> · <a href="https://github.com/xvxvxxvxvv/F34zone/issues">Report a problem</a></p>
+</div>
+
+## Getting started
+
+1. [Download F34zone.exe](https://f34zone.cv/download) and save it in a folder where you have write access.
+2. Run the launcher and sign in with your username and password. Email is optional when creating an account.
+3. Open **Discover** and choose a game. Start the download from its page or add it to your library for later.
+
+F34zone checks for updates when you open the launcher.
+
+## Library and downloads
+
+| Feature | How it works |
+| --- | --- |
+| Library | See installed games separately from titles saved for later. Create collections and track your playtime. |
+| Download queue | Download one or two games at a time. Pause a download to start the next one in line. |
+| Progress | For archives, the first 50% tracks the download. The second half covers extraction and installation. |
+| Alternate links | If a download stays slow and another compatible link is available, use the yellow button to restart from that source. |
+| Save backups | Back up and restore save files for supported games. |
+
+## Storage and repairs
+
+Once F34zone installs a game and identifies its executable, it removes the downloaded ZIP. To repair the game later, you may need to download the original archive for that exact version again.
+
+## Report a problem
+
+[Open an issue](https://github.com/xvxvxxvxvv/F34zone/issues/new) with your launcher version, Windows version, and steps to reproduce the problem. Remove personal information, passwords, and tokens from screenshots or logs before posting.
+
+This repository hosts official Windows downloads and release notes. The launcher source code is not included.
