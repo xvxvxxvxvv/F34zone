@@ -8,13 +8,20 @@
 
 ## Screenshots
 
-F34zone 0.33.118 on Windows, shown with sample games and activity.
+Select any screenshot to open it at full resolution. Game artwork is blurred in these previews.
 
-![Library with six games saved for later](https://f34zone.cv/screenshots/0.33.118/library.png)
+| Discover | Library | Appearance |
+| :---: | :---: | :---: |
+| [![Discover featured games](https://f34zone.cv/screenshots/launcher/discover.png)](https://f34zone.cv/screenshots/launcher/discover.png) | [![Library and recently played games](https://f34zone.cv/screenshots/launcher/library.png)](https://f34zone.cv/screenshots/launcher/library.png) | [![Themes and visual effects](https://f34zone.cv/screenshots/launcher/themes.png)](https://f34zone.cv/screenshots/launcher/themes.png) |
 
-| Downloads | Monthly recap |
-| :---: | :---: |
-| ![Download progress and queue controls](https://f34zone.cv/screenshots/0.33.118/downloads.png) | ![Monthly playtime and achievements](https://f34zone.cv/screenshots/0.33.118/review.png) |
+<details>
+<summary>More screenshots · Trending, Surprise me, Downloads and Settings</summary>
+
+| Trending | Surprise me | Downloads | Settings |
+| :---: | :---: | :---: | :---: |
+| [![Trending games](https://f34zone.cv/screenshots/launcher/trending.png)](https://f34zone.cv/screenshots/launcher/trending.png) | [![Surprise me game picker](https://f34zone.cv/screenshots/launcher/surprise.png)](https://f34zone.cv/screenshots/launcher/surprise.png) | [![Download queue](https://f34zone.cv/screenshots/launcher/downloads.png)](https://f34zone.cv/screenshots/launcher/downloads.png) | [![Language and navigation settings](https://f34zone.cv/screenshots/launcher/general.png)](https://f34zone.cv/screenshots/launcher/general.png) |
+
+</details>
 
 ## Getting started
 
